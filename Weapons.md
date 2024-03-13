@@ -1,15 +1,25 @@
-# Daggers
-# Sword
-# Axe
-# Hammer
+# Melee
+## Daggers
+## Sword
+## Axe
+## Hammer
 
 ***
-# Wand
-# Staff
-# Tome
-# Environmental
+# Mage
+## Wand
+## Staff
+## Tome
+## Environmental
 
 ***
-# Bow
-# Throwing
-# Gun
+# Ranger
+## Bow
+## Throwing
+## Gun
+
+***
+# Bard (Ignore for now)
+## Woodwind
+## Brass
+## Strings
+## Percussion
