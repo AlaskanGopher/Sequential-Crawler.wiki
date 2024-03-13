@@ -1,28 +1,29 @@
 # Melee
-### Daggers
-* Rusty Dagger - 1 beats
-### Sword
-### Axe
-### Hammer
+### Daggers - 1 beats
+* Rusty Dagger
+### Axe - 2 beats
+### Sword - 3 beats
+### Hammer - 4 beats
 
 ***
 # Mage
-### Wand
-* Twig Wand - 2 beats
-### Staff
-### Tome
-### Environmental
+### Environmental - 1 beat
+### Wand - 2 beats
+* Twig Wand
+### Staff - 3 beats
+### Tome - 4 beats
 
 ***
 # Ranger
-### Bow
-* Dumb Bow - 4 beats
-### Throwing
-### Gun
+### Throwing - 1 beat
+### Gun - 2 beat
+### Bow - 3 beat
+* Dumb Bow
+### Crossbow - 4 beat
 
 ***
 # Bard (Ignore for now)
+### Percussion
 ### Woodwind
 ### Brass
 ### Strings
-### Percussion
